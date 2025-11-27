@@ -1,0 +1,3 @@
+asistencia_id,miembro_id,nombre,fecha,hora,tipo
+1,1,marta,2025-11-26,18:32:10,ENTRADA
+2,1,marta,2025-11-26,18:32:15,SALIDA

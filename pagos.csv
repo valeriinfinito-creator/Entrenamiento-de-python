@@ -1,0 +1,2 @@
+pago_id,miembro_id,nombre,monto,fecha_pago,mes_pagado,año,metodo
+1,1,marta,30.00,2025-11-26,11,2025,EFECTIVO
